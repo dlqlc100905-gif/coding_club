@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FIT FINDER | 옷 가격 비교</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 상단 메뉴 -->
+  <header class="header">
+    <a href="#" class="logo">FIT FINDER</a>
+    <nav>
+      <a href="#home">홈</a>
+      <a href="#about">서비스 소개</a>
+      <a href="#search">상품 검색</a>
+    </nav>
+  </header>
+
+  <!-- 메인 화면 -->
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="tag">SMART FASHION PRICE</span>
+        <h1>마음에 드는 옷,<br>
+          <span>더 저렴하게!</span>
+        </h1>
+        <p>
+          옷 사진 한 장으로 비슷한 상품을 찾고<br>
+          여러 쇼핑몰의 가격을 비교해 보세요.
+        </p>
+
+        <a href="#search" class="main-button">
+          가격 비교 시작하기
+        </a>
+      </div>
+    </section>
+
+    <!-- 사진 업로드 영역 -->
+    <section class="search-section" id="search">
+      <div class="section-title">
+        <span class="tag">IMAGE SEARCH</span>
+        <h2>어떤 옷을 찾고 있나요?</h2>
+        <p>마음에 드는 옷의 사진을 업로드해 주세요.</p>
+      </div>
+
+      <div class="upload-box">
+        <input
+          type="file"
+          id="imageInput"
+          accept="image/*"
+          hidden
+        >
+
+        <div id="uploadContent">
+          <div class="upload-icon">📸</div>
+          <h3>옷 사진을 업로드하세요</h3>
+          <p>JPG, PNG 이미지 파일을 선택할 수 있습니다.</p>
+          <button id="uploadButton" class="main-button">
+            사진 선택하기
+          </button>
+        </div>
+
+        <img id="previewImage" alt="업로드한 옷 사진 미리보기">
+      </div>
+
+      <button id="searchButton" class="search-button" disabled>
+        상품 검색하기
+      </button>
+
+      <p id="statusMessage" class="status"></p>
+    </section>
+
+    <!-- 검색 결과 -->
+    <section class="result-section" id="results">
+      <div class="section-title">
+        <span class="tag">SEARCH RESULTS</span>
+        <h2>상품 가격 비교</h2>
+        <p>테스트 상품 데이터를 이용한 검색 결과입니다.</p>
+      </div>
+
+      <div id="productList" class="product-list">
+        <p class="empty-message">
+          먼저 옷 사진을 업로드하고 검색해 주세요.
+        </p>
+      </div>
+    </section>
+
+    <!-- 서비스 소개 -->
+    <section class="about-section" id="about">
+      <span class="tag">ABOUT FIT FINDER</span>
+      <h2>합리적인 쇼핑의 시작</h2>
+      <div class="feature-list">
+        <div class="feature">
+          <span>📷</span>
+          <h3>사진 업로드</h3>
+          <p>원하는 옷의 사진을 간편하게 등록하세요.</p>
+        </div>
+
+        <div class="feature">
+          <span>🔍</span>
+          <h3>상품 검색</h3>
+          <p>동일하거나 비슷한 스타일의 상품을 찾아보세요.</p>
+        </div>
+
+        <div class="feature">
+          <span>💰</span>
+          <h3>가격 비교</h3>
+          <p>상품 가격과 배송비를 함께 비교하세요.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 하단 -->
+  <footer>
+    <h3>FIT FINDER</h3>
+    <p>Find Your Style, Find Your Price.</p>
+    <small>© 2026 FIT FINDER. Educational Project.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
